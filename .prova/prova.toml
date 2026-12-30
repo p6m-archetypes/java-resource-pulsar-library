@@ -1,0 +1,20 @@
+# Proofs for this library. Run `prova` from the repository root.
+#
+# The library renders a Spring Pulsar configuration into a Java service's server module. The proof
+# renders the library standalone (archetype.lua) and reads the rendered configuration, so the host
+# needs neither docker nor a JDK.
+[requires]
+prova = ">= 0.30"
+
+[run]
+proofs = ["proofs"]
+
+[profiles.ci]
+format = "json"
+
+# The design docs are the spec: each normative sentence carries a `<!-- claim: id -->` anchor,
+# and each proof names the claim it proves with `covers`. `prova owed` lists claims no proof
+# covers; `prova specs backfill` lists proofs no claim backs.
+[[specs.source]]
+type = "directory"
+path = "docs/design"

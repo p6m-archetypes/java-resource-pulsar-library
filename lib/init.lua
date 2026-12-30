@@ -3,7 +3,7 @@
 --
 -- The calling archetype is responsible for adding the corresponding
 -- Maven dependency to the server module's pom.xml:
---   pulsar: spring-pulsar-spring-boot-starter
+--   pulsar: org.springframework.boot:spring-boot-starter-pulsar
 --
 -- API:
 --   local pulsar = require("java-resource-pulsar")

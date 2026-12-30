@@ -10,4 +10,5 @@ spring:
       topic-name: ${MESSAGING_TOPIC:{{ project-name }}}
     consumer:
       topics: ${MESSAGING_TOPIC:{{ project-name }}}
-      subscription-name: ${MESSAGING_SUBSCRIPTION_NAME:{{ project-name }}-sub}
+      subscription:
+        name: ${MESSAGING_SUBSCRIPTION_NAME:{{ project-name }}-sub}
